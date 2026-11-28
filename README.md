@@ -1,4 +1,4 @@
-# Kravos Player
+# Džuboks (Kravos Player)
 
 Personal Android music player that streams MP3 and FLAC straight from Google Drive.
 Built in the spirit of CloudPlayer's paid tier, plus a practice mode for learning bass lines.

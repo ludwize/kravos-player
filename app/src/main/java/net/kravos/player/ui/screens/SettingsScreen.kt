@@ -238,7 +238,7 @@ fun SettingsScreen(vm: MainViewModel) {
 
             HorizontalDivider(Modifier.padding(top = 16.dp))
             Text(
-                "Kravos Player ${BuildConfig.VERSION_NAME}\nPersonal build • talks only to Google Drive (read-only)",
+                "Džuboks ${BuildConfig.VERSION_NAME}\nPersonal build • Google Drive (read-only), radio and podcasts",
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                 modifier = Modifier.padding(16.dp),

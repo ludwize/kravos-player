@@ -79,7 +79,7 @@ fun LibraryScreen(vm: MainViewModel) {
     LaunchedEffect(pager.currentPage) { vm.libraryTab = pager.currentPage }
 
     Column(Modifier.fillMaxSize()) {
-        TopAppBar(title = { Text("Kravos Player") })
+        TopAppBar(title = { Text("Džuboks") })
         if (scan.running) {
             val progress = if (scan.total > 0) scan.done.toFloat() / scan.total else 0f
             if (scan.total > 0) LinearProgressIndicator(progress = { progress }, modifier = Modifier.fillMaxWidth())
